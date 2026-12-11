@@ -1,0 +1,38 @@
+COUNTRIES
+rai:admin0
+Russia               8029
+United States        3562
+Canada               2966
+China                2935
+Brazil               2037
+                     ... 
+Lebanon                 5
+Siachen-Saltoro         5
+Antigua & Barbuda       5
+Iceland                 3
+Antarctica              1
+Name: count, Length: 164, dtype: int64
+
+DATA SPLITS
+tortilla:data_split
+train         47360
+test           1715
+validation     1172
+Name: count, dtype: int64
+
+LABEL TYPES
+label_type
+nolabel     29400
+high        10847
+scribble    10000
+Name: count, dtype: int64
+
+YEARS
+stac:time_start
+2017       25
+2018     3951
+2019    29203
+2020    16959
+2021       73
+2022       36
+Name: count, dtype: int64
