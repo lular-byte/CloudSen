@@ -1,0 +1,129 @@
+
+FIELDS:
+ - datapoint_id
+ - begin
+ - length
+ - roi_id
+ - equi_id
+ - equi_zone
+ - s2_id_gee
+ - s2_id
+ - s2_date
+ - s2_mean_solar_azimuth_angle
+ - s2_mean_solar_zenith_angle
+ - proj_epsg
+ - proj_geometry
+ - proj_shape
+ - proj_centroid
+ - proj_transform
+ - label_type
+ - fixed
+ - split
+ - url
+ - metadata_length
+ - thick_percentage
+ - thin_percentage
+ - cloud_shadow_percentage
+ - clear_percentage
+
+SAMPLE CONTENT:
+
+datapoint_id
+<class 'str'>
+ROI_0002__20190116T142751_20190116T143701_T19GDN
+
+begin
+<class 'int'>
+0
+
+length
+<class 'int'>
+3114584
+
+roi_id
+<class 'str'>
+ROI_0002
+
+equi_id
+<class 'str'>
+SA5120_E1260N0461
+
+equi_zone
+<class 'str'>
+SA
+
+s2_id_gee
+<class 'str'>
+20190116T142751_20190116T143701_T19GDN
+
+s2_id
+<class 'str'>
+S2A_MSIL1C_20190116T142751_N0207_R053_T19GDN_20190116T174949
+
+s2_date
+<class 'str'>
+2019-01-16T14:44:40Z
+
+s2_mean_solar_azimuth_angle
+<class 'float'>
+59.1771642221
+
+s2_mean_solar_zenith_angle
+<class 'float'>
+56.1485388642
+
+proj_epsg
+<class 'int'>
+32719
+
+proj_geometry
+<class 'str'>
+POLYGON ((419020 5246130, 424110 5246130, 424110 5251220, 419020 5251220, 419020 5246130))
+
+proj_shape
+<class 'int'>
+509
+
+proj_centroid
+<class 'str'>
+POINT (-69.9609 -42.91051)
+
+proj_transform
+<class 'str'>
+10, 0, 419020, 0, -10, 5251220
+
+label_type
+<class 'str'>
+high
+
+fixed
+<class 'int'>
+0
+
+split
+<class 'str'>
+train
+
+url
+<class 'str'>
+https://huggingface.co/datasets/isp-uv-es/CloudSEN12Plus/resolve/main/train/train_509_high.mlstac
+
+metadata_length
+<class 'int'>
+642000
+
+thick_percentage
+<class 'int'>
+86
+
+thin_percentage
+<class 'int'>
+0
+
+cloud_shadow_percentage
+<class 'int'>
+12
+
+clear_percentage
+<class 'int'>
+2

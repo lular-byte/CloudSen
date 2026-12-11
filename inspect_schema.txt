@@ -1,0 +1,17 @@
+description: 
+citation: 
+homepage: 
+license: 
+features: {'datapoint_id': Value('large_string'), 'begin': Value('int64'), 'length': Value('int64'), 'roi_id': Value('large_string'), 'equi_id': Value('large_string'), 'equi_zone': Value('large_string'), 's2_id_gee': Value('large_string'), 's2_id': Value('large_string'), 's2_date': Value('large_string'), 's2_mean_solar_azimuth_angle': Value('float64'), 's2_mean_solar_zenith_angle': Value('float64'), 'proj_epsg': Value('int64'), 'proj_geometry': Value('large_string'), 'proj_shape': Value('int64'), 'proj_centroid': Value('large_string'), 'proj_transform': Value('large_string'), 'label_type': Value('large_string'), 'fixed': Value('int64'), 'split': Value('large_string'), 'url': Value('large_string'), 'metadata_length': Value('int64'), 'thick_percentage': Value('int64'), 'thin_percentage': Value('int64'), 'cloud_shadow_percentage': Value('int64'), 'clear_percentage': Value('int64')}
+post_processed: None
+supervised_keys: None
+builder_name: parquet
+dataset_name: cloud_sen12_plus
+config_name: default
+version: 0.0.0
+splits: {'train': SplitInfo(name='train', num_bytes=31049774, num_examples=47362), 'validation': SplitInfo(name='validation', num_bytes=780658, num_examples=1172), 'test': SplitInfo(name='test', num_bytes=1109554, num_examples=1715)}
+download_checksums: None
+download_size: 4652368
+post_processing_size: None
+dataset_size: 32939986
+size_in_bytes: None
