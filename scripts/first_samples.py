@@ -23,6 +23,6 @@ for i, sample in enumerate(ds):
 
 df = pd.DataFrame(rows)
 
-df.to_csv("first_100_samples.csv", index=False)
+df.to_csv("outputs/first_100_samples.csv", index=False)
 
 print(df.head())

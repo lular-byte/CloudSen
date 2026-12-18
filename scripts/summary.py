@@ -9,13 +9,14 @@ dataset = tacoreader.load(
 
 
 gdf = dataset.to_geodataframe()
+gdf.to_parquet("data/cloudsen_metadata.parquet")
 
 years = pd.to_datetime(
     gdf["stac:time_start"],
     unit="s"
 ).dt.year
 
-with open("dataset_summary.txt", "w", encoding="utf-8") as f:
+with open("outputs/dataset_summary.txt", "w", encoding="utf-8") as f:
 
     f.write("COUNTRIES\n")
     f.write(str(gdf["rai:admin0"].value_counts()))

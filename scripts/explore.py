@@ -10,7 +10,7 @@ ds = load_dataset(
 
 sample = next(iter(ds))
 
-with open("data_explore", "w") as f:
+with open("outputs/data_explore", "w") as f:
     print("\nFIELDS:",file=f)
     for key in sample.keys():
         print(f" - {key}",file=f)
