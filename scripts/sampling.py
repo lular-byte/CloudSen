@@ -9,7 +9,7 @@ downloaded = gpd.read_parquet(
 
 # 2. Set random seed for reproducibility
 SEED = 42
-rng = np.random.default_rng(SEED)
+
 
 # 3. Keep all test and validation samples
 selection = downloaded[
@@ -91,5 +91,5 @@ selection.to_csv(
     "data/selected_samples.csv",
     index=False
 )
-print
+
 
