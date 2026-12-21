@@ -72,11 +72,17 @@ print(
     selected_training.groupby("equi_zone")["roi_id"].nunique()
 )
 
-# 10. Check samples per split
+# 10. Check samples and locations per split
 print("\nSelected samples per split:")
 
 print(
     selection["tortilla:data_split"].value_counts()
+)
+
+print("\nNumber of locations per split:")
+
+print(
+    selection.groupby("tortilla:data_split")["roi_id"].nunique()
 )
 
 
@@ -85,5 +91,5 @@ selection.to_csv(
     "data/selected_samples.csv",
     index=False
 )
-
+print
 
