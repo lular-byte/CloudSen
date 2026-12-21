@@ -11,7 +11,16 @@ Siachen-Saltoro         5
 Antigua & Barbuda       5
 Iceland                 3
 Antarctica              1
-Name: count, Length: 164, dtype: int64
+Name: count, Length: 164, dtype: int64ZONES
+equi_zone
+AS    14571
+AF    11313
+NA     7946
+EU     7863
+SA     5801
+OC     2741
+AN       12
+Name: count, dtype: int64
 
 DATA SPLITS
 tortilla:data_split
@@ -36,3 +45,42 @@ stac:time_start
 2021       73
 2022       36
 Name: count, dtype: int64
+
+===============================
+FIRST EXAMPLE OF EACH COLUMN
+
+internal:subfile: /vsisubfile/10460113754_1437347,/vsicurl/https://huggingface.co/datasets/tacofoundation/cloudsen12/resolve/main/cloudsen12-l1c.0004.part.taco
+tortilla:id: ROI_00001__20190212T142031_20190212T143214_T19FDF
+tortilla:file_format: TORTILLA
+tortilla:data_split: test
+tortilla:offset: 10460113754
+tortilla:length: 1437347
+stac:crs: EPSG:32719
+stac:geotransform: [ 4.40030e+05  1.00000e+01  0.00000e+00  4.57391e+06  0.00000e+00 -1.00000e+01]
+stac:raster_shape: [512 512]
+stac:time_start: 1549982186.0
+stac:time_end: 1549982186.0
+stac:centroid: POINT (-69.785036 -49.008072)
+rai:ele: 454.96771240234375
+rai:cisi: 0.0
+rai:gdp: 580455.0625
+rai:hdi: 0.856195867061615
+rai:gmi: 0.002236973959952593
+rai:pop: 0.0
+rai:admin0: Argentina
+rai:admin1: Santa Cruz
+rai:admin2: Río Chico
+roi_id: ROI_00001
+old_roi_id: ROI_0001
+equi_id: SA5120_E1276N0328
+equi_zone: SA
+label_type: high
+s2_id: S2A_MSIL1C_20190212T142031_N0207_R010_T19FDF_20190212T191443
+real_proj_shape: 509
+s2_mean_solar_azimuth_angle: 50.0524479398
+s2_mean_solar_zenith_angle: 44.7780643248
+thick_percentage: 0
+thin_percentage: 32
+cloud_shadow_percentage: 0
+clear_percentage: 68
+geometry: POINT (-69.785036 -49.008072)

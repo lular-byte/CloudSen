@@ -10,6 +10,8 @@ eligible = gdf[
     (gdf["real_proj_shape"] == 509)
 ].copy()
 
+eligible.to_parquet("data/downloaded_cloudsen_metadata.parquet")
+
 # Define the Git repository directory
 PROJECT_DIR = Path(__file__).resolve().parent
 
