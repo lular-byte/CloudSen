@@ -16,15 +16,6 @@ datasets = {
 
 selected_samples = pd.read_csv("data/selected_samples.csv", keep_default_na=False)
 
-columns = [
-    "calculated_clear_percentage",
-    "calculated_thick_percentage",
-    "calculated_thin_percentage",
-    "calculated_cloud_shadow_percentage"
-]
-
-selected_samples[columns] = np.nan
-
 # Process every image from your selected sample
 for row_idx, row in selected_samples.iterrows():
 
